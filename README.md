@@ -75,5 +75,5 @@ Cloud-based dashboards with BigQuery / Snowflake
 
 **📬 Contact**
 If you’re looking for analytics work—freelance or full-time—feel free to connect:
-Email: picklumithu@gmail.com
+[Email]picklumithu@gmail.com
 [LinkedIn](https://www.linkedin.com/in/subrata-sarker/)
