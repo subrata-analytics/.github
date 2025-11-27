@@ -2,7 +2,7 @@
 
 Welcome to my data analytics portfolio.
 
-This project brings together three professional, end-to-end workflows demonstrating my capabilities across SQL, Python, Excel automation, ETL engineering, dashboard development, and business insights creation using multiple BI tools.
+This set of projects brings together three professional, end-to-end workflows demonstrating my capabilities across SQL, Python, Excel automation, ETL engineering, dashboard development, and business insights creation using multiple BI tools.
 Each repository represents a standalone, production-style analytics project designed to mirror the types of problems solved in real business environments.
 
 **📁 Repositories Included**
